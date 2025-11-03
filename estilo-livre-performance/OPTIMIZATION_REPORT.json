@@ -1,0 +1,80 @@
+{
+  "images": [
+    {
+      "file": "estilo-livre/img/banner.jpg",
+      "width": 168,
+      "height": 299,
+      "orig_kb": 3.4,
+      "webp_kb": 2.8,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/blog1.jpg",
+      "width": 600,
+      "height": 400,
+      "orig_kb": 6.2,
+      "webp_kb": 1.9,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/cliente1.jpg",
+      "width": 300,
+      "height": 300,
+      "orig_kb": 5.3,
+      "webp_kb": 2.8,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/cliente2.jpg",
+      "width": 300,
+      "height": 300,
+      "orig_kb": 5.4,
+      "webp_kb": 2.8,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/logo.jpg",
+      "width": 225,
+      "height": 225,
+      "orig_kb": 11.2,
+      "webp_kb": 10.0,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/servico1.jpg",
+      "width": 600,
+      "height": 400,
+      "orig_kb": 7.3,
+      "webp_kb": 2.7,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/servico2.jpg",
+      "width": 600,
+      "height": 400,
+      "orig_kb": 7.2,
+      "webp_kb": 2.6,
+      "chosen": "webp"
+    },
+    {
+      "file": "estilo-livre/img/servico3.jpg",
+      "width": 600,
+      "height": 400,
+      "orig_kb": 8.2,
+      "webp_kb": 3.2,
+      "chosen": "webp"
+    }
+  ],
+  "html_updates": [
+    "estilo-livre/index.html"
+  ],
+  "css_minified": [
+    {
+      "file": "estilo-livre/css/estilos.css",
+      "minified": "estilo-livre/css/estilos.min.css",
+      "before_kb": 0.3,
+      "after_kb": 0.3
+    }
+  ],
+  "js_minified": []
+}

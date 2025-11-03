@@ -1,0 +1,40 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary {
+  background-color: #c59d5f;
+  border-color: #c59d5f;
+}
+
+.btn-primary:hover {
+  background-color: #b88c49;
+  border-color: #b88c49;
+}
+
+
+/* Acessibilidade: foco visível para teclado */
+:focus-visible { outline: 3px solid #005fcc; outline-offset: 3px; }
+/* Link para pular conteúdo */
+.skip-link {
+  position: absolute; left: 8px; top: -40px; background: #ffffff; color: #000;
+  padding: 8px 12px; border: 2px solid #005fcc; border-radius: 6px;
+}
+.skip-link:focus { top: 8px; }
+/* Contraste de texto mínimo */
+body { color: #111; background: #fff; }
+a { color: #0a58ca; }
+/* Melhorar contraste de botões genéricos */
+button, .btn {
+  color: #fff; background: #111; border: 2px solid #111; border-radius: 8px; padding: 8px 14px;
+}
+button:focus-visible, .btn:focus-visible { outline: 3px solid #ffbf00; outline-offset: 3px; }
